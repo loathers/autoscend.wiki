@@ -9,6 +9,6 @@ autoscend is a script that will play through an entire ascension for you in the 
 * Prerequisite skills to perm
 * How to report bugs properly?
 * Are you getting a function not found error? Check out the fix
-* FAQ
+* [[Common Issues]]
 * [[Path Support]]
 * [[IOTM Support]]
