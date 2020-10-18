@@ -7,7 +7,7 @@ autoscend is a script that will play through an entire ascension for you in the 
 * Are you on the most [most recent version of KoLmafia](https://ci.kolmafia.us/)?
 * Is KoLmafia out of sync with your game state? Try rerunning autoscend and see if the issue sorts itself out.
 * Prerequisite skills to perm
-* How to report bugs properly?
+* [[report issues]]
 * Are you getting a function not found error? Check out the fix
 * [[Common Issues]]
 * [[Path Support]]
