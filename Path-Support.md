@@ -45,7 +45,7 @@ https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/185
 Previously extremely broken. Most of the time it fails to wear any equipment that it needs. Currently it gets confused with Non-Combats and loses combat occasionally, but with some coaxing a run is possible. Just make sure to watch it carefully (preferably with tourguide open) to make sure you catch it trying to go somewhere without the correct outfit and thus preventing wasted adventures
 
 ### 31. Live. Ascend. Repeat.
-??
+Tested with high IOTM account. A few infinite loops caught and fixed. Might be some other issues still lurking there, but otherwise it works.
 
 ### 30. License to Adventure
 it is ok
@@ -80,7 +80,7 @@ The recommended choices in Valhalla for Actually Ed the Undying are:
 works well
 
 ### 21. Picky
-??
+It is just like a partial standard run. should work fine.
 
 ### 19. Heavy Rains
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/198
