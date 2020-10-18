@@ -12,7 +12,18 @@ Your recorded skill point value might be wrong. use gCLI command `get darkGyffte
 You might be running the wrong script. There are a bunch of files in `/autoascend/` folder that are path-specific and not real scripts. Those files contain functions that get imported into the real autoscend script, and as such are not designed to actually be ran directly.
 Files such as `auto_batpath.ash` and auto_sneakypete.ash`. You do not want to run these! You want to run autoscend.ash , no matter what challenge path you’re in. I promise. It’ll be fine.
 
-### It’s getting stuck in an infinite loop
+### Autoscend is getting stuck in an infinite loop
 You need to disable the kingdom of loathing (not mafia. Kingdom of loathing itself) setting for zone level warnings: In “options” check Disable "This area might be too tough for you" warnings
 
 If this still happens after doing the above, report it as a bug
+
+### The script says there’s nothing left to do but I definitely see stuff left to do
+#### Billiards room
+The script tries to avoid adventuring unless it has enough pool skill to guarantee success. Drink more (up to 10 inebriety), that helps. If you can’t get drunker, take a look at http://kol.coldfront.net/thekolwiki/index.php/Pool_Skill and figure out how to do it manually. In aftercore, considering doing the Billiards Room semirare adventure to increase your base pool skill - it’ll make future runs faster!
+#### Nope, it’s not the billiards room
+Weird. Check to see if any warnings are being logged, then if not, execute the following GCLI commands:
+`debug ash on`
+`autoscend.ash`
+This will make a ~250MB .txt file with a name like `ASH_20200423`. Prune this down with the following command-line command (on MacOS or Linux, or the WSL, not Mafia)
+    `grep 'Entering function\|returned: ' ASH_20200423.txt > filtered.txt`
+Then send us `filtered.txt`
