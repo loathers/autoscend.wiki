@@ -2,118 +2,8 @@
 autoscend is focused on actively supporting standard, current challenge path, and Actually Ed the Undying.
 However many older paths still work and even receive the occasional update.
 
-## Path
-
-### Low Key Summer
-mostly implemented. It will do the majority of the path. Then abort telling you to do a few zones that are not being automated yet.
-
-### Path of the Plumber
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/325
-it works. Requires you to eat manually. Fights as if you are a moxie build so if you do the pie trick with the diabolic pizza oven then it will not be able to do scaling battles until you gain enough moxie.
-
-### Kingdom of exploathing
-it is ok
-
-### Two Crazy Random Summer
-???
-
-### Dark Gyffte
-it is ok. with lots of perm points (from doing that path before) and IOTMs it is a breeze. But with no IOTMs and low perm points it will keep on dying so you should do the first few runs manually
-
-### Disguises Delimit
-can complete runs. It will die against every protest mask in the early run, requiring manual intervention for killing ed and naughty sorceress. At gremlins it aborts and tells the user to do them manually then rerun autoscend.
-
-### G-Lover
-Possible. Consumption currently needs to be handled manually as Mafia’s Item Manager (or maybe the consumption script) doesn’t recognise the G issue (tries to Summon Clip Art, for example).
-
-### Pocket Familiars
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/185
-Previously extremely broken. Most of the time it fails to wear any equipment that it needs. Currently it gets confused with Non-Combats and loses combat occasionally, but with some coaxing a run is possible. Just make sure to watch it carefully (preferably with tourguide open) to make sure you catch it trying to go somewhere without the correct outfit and thus preventing wasted adventures
-
-### Live. Ascend. Repeat.
-??
-
-### License to Adventure
-it is ok
-
-### Gelantinous Noob
-it is ok
-
-### Nuclear Autumn
-??
-
-### The Source
-it is ok
-
-### Avatar of West of Loathing
-it is ok
-
-### Community Service
-there is some really old and mostly outdated implementation. Not recommended if you own any IOTMs that let you do it more efficiently
-
-### One Crazy Random Summer
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/321
-??
-
-### Actually Ed the Undying
-works well
-
-### Picky
-??
-
-### Heavy Rains
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/198
-works well
-
-### Slow and Steady
-works like a slow unrestricted run. If you manually pull 20 cornucopias on day3 to skip war you can do a 4 day run with autoscend.
-
-### Avatar of Sneaky pete
-it is ok. Room for improvement
-
-### Class Act II
-tested with pastamancer and no issues found.
-with no IOTM seal clubber the run took 9 days which is way too long. Needs optimization
-
-### KOLHS
-it does not know how to handle special drinking rules in KOHLS (very few drinks are allowed in that path. And you need to drink some items as soon as they drop). Which pretty much wastes most of your liver space. Also you will probably need to manually do the initial adventures in kohls and also upgrading yearbook camera manually (if you are going for that trophy). That said, you can let it run and handle the rest of the day. Works better in softcore where you can pull the right drinks to avoid completely wasting your liver space
-
-### BIG
-works well
-
-### Avatar of Jarlsberg
-unplayable. It does not know how to fight. eating support minimally tested
-
-### Class Act
-tested with pastamancer and no issues found
-
-### Zombie Slayer
-zero implementation in autoscend... also needs better mafia support before we can even start on it.
-
-### Bugbear invasion
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/90
-It will finish most of the run but won’t do path specific stuff. With lots of copiers it is still possible to do 2day run by first running autoscend and then manually using all your copiers to manually do path specific fights.
-
-### Avatar of Boris:
-as of 2020-05-17:
--boris is poorly implemented on autoscend right now. if you insist on playing it:
---it does not know how to use laugh it off to heal (it can only use it to burn excess MP regen which is a very small amount per adv), nontrivial to fix so it will be a while before fixed.
---manually do clancy quests, you will need the regen. mafia tracking is broken on this which causes inevitable infinite loop
---whenever it dies it is suggested you spend some ~50 turns in haunted bedroom farming meat, mox, and mus so you can overpower your enemies without dying.
---use all your clovers on moxie (haunted ballroom) every day
---you might want to manually rush steel lasagna.
---you definitely want to manually rush unlocking spookyraven 2nd floor for access to haunted bedroom
---if you die to a ghost somewhere, manually eat until at your stomach fullness is at least 5 so that it can deal damage to it via heroic belch. (it does not use that skill unless at least at 5 stomach because that skill deals scaling damage based on stomach fullness)
-
-### Trendy
-works like a semi-unrestricted run. Can do a 2 day run
-
-### Way of the Surprising Fist
-it mostly works, with manual interventions. Acquiring Teachings of the Fist needs to be done manually, as does unlocking hidden city buildings (no machete), and adventuring on the zeppelin (no ticket possible), and it gets stuck when it doesn’t have enough meat to buy something.
-
-### Bees Hate You
-it works, can do a 4 day run with many skills and IOTMs.
-even received a big update recently, which might have cut down that day figure.
+## Path Details
+Note below that some path numbers are skipped. that is because those paths were never released
 
 ### Hardcore
 works well.
@@ -124,3 +14,129 @@ works well. could use some pulls optimizations. often leaves unused pulls for yo
 ### Casual
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
 Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
+
+### 40. Grey Goo
+does not do anything. just lets you know how many days are left (you automatically finish it on day 3 regardless of what you do. can do a 0 adv run)
+
+### 39. Low Key Summer
+mostly implemented. It will do the majority of the path. Then abort telling you to do a few zones that are not being automated yet.
+
+### 38. Path of the Plumber
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/325
+it works. Requires you to eat manually. Fights as if you are a moxie build so if you do the pie trick with the diabolic pizza oven then it will not be able to do scaling battles until you gain enough moxie.
+
+### 37. Kingdom of Exploathing
+it is ok
+
+### 36. Two Crazy Random Summer
+???
+
+### 35. Dark Gyffte
+it is ok. with lots of perm points (from doing that path before) and IOTMs it is a breeze. But with no IOTMs and low perm points it will keep on dying so you should do the first few runs manually
+
+### 34. Disguises Delimit
+can complete runs. It will die against every protest mask in the early run, requiring manual intervention for killing ed and naughty sorceress. At gremlins it aborts and tells the user to do them manually then rerun autoscend.
+
+### 33. G-Lover
+Possible. Consumption currently needs to be handled manually as Mafia’s Item Manager (or maybe the consumption script) doesn’t recognise the G issue (tries to Summon Clip Art, for example).
+
+### 32. Pocket Familiars
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/185
+Previously extremely broken. Most of the time it fails to wear any equipment that it needs. Currently it gets confused with Non-Combats and loses combat occasionally, but with some coaxing a run is possible. Just make sure to watch it carefully (preferably with tourguide open) to make sure you catch it trying to go somewhere without the correct outfit and thus preventing wasted adventures
+
+### 31. Live. Ascend. Repeat.
+??
+
+### 30. License to Adventure
+it is ok
+
+### 29. Gelatinous Noob
+it is ok
+
+### 28. Nuclear Autumn
+??
+
+### 27. The Source
+it is ok
+
+### 26. Avatar of West of Loathing
+it is ok
+
+### 25. Community Service
+there is some really old and mostly outdated implementation. Not recommended if you own any IOTMs that let you do it more efficiently
+
+### 24. One Crazy Random Summer
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/321
+??
+
+### 23. Actually Ed the Undying
+works well
+
+### 22. Standard
+works well
+
+### 21. Picky
+??
+
+### 19. Heavy Rains
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/198
+works well
+
+### 18. Slow and Steady
+works like a slow unrestricted run. If you manually pull 20 cornucopias on day3 to skip war you can do a 4 day run with autoscend.
+
+### 17. Avatar of Sneaky pete
+it is ok. Room for improvement
+
+### 16. Class Act II: A Class For Pigs
+tested with pastamancer and no issues found.
+with no IOTM seal clubber the run took 9 days which is way too long. Needs optimization
+
+### 15. KOLHS
+it does not know how to handle special drinking rules in KOHLS (very few drinks are allowed in that path. And you need to drink some items as soon as they drop). Which pretty much wastes most of your liver space. Also you will probably need to manually do the initial adventures in kohls and also upgrading yearbook camera manually (if you are going for that trophy). That said, you can let it run and handle the rest of the day. Works better in softcore where you can pull the right drinks to avoid completely wasting your liver space
+
+### 14. BIG
+works well
+
+### 12. Avatar of Jarlsberg
+unplayable. It does not know how to fight. eating support minimally tested
+
+### 11. Class Act
+tested with pastamancer and no issues found
+
+### 10. Zombie Slayer
+zero implementation in autoscend... also needs better mafia support before we can even start on it.
+
+### 9. Bugbear invasion
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/90
+It will finish most of the run but won’t do path specific stuff. With lots of copiers it is still possible to do 2day run by first running autoscend and then manually using all your copiers to manually do path specific fights.
+
+### 8. Avatar of Boris:
+as of 2020-05-17:
+-boris is poorly implemented on autoscend right now. if you insist on playing it:
+--it does not know how to use laugh it off to heal (it can only use it to burn excess MP regen which is a very small amount per adv), nontrivial to fix so it will be a while before fixed.
+--manually do clancy quests, you will need the regen. mafia tracking is broken on this which causes inevitable infinite loop
+--whenever it dies it is suggested you spend some ~50 turns in haunted bedroom farming meat, mox, and mus so you can overpower your enemies without dying.
+--use all your clovers on moxie (haunted ballroom) every day
+--you might want to manually rush steel lasagna.
+--you definitely want to manually rush unlocking spookyraven 2nd floor for access to haunted bedroom
+--if you die to a ghost somewhere, manually eat until at your stomach fullness is at least 5 so that it can deal damage to it via heroic belch. (it does not use that skill unless at least at 5 stomach because that skill deals scaling damage based on stomach fullness)
+
+### 7. Trendy
+works like a semi-unrestricted run. Can do a 2 day run
+
+### 6. Way of the Surprising Fist
+it mostly works, with manual interventions. Acquiring Teachings of the Fist needs to be done manually, as does unlocking hidden city buildings (no machete), and adventuring on the zeppelin (no ticket possible), and it gets stuck when it doesn’t have enough meat to buy something.
+
+### 4. Bees Hate You
+it works, can do a 4 day run with many skills and IOTMs.
+even received a big update recently, which might have cut down that day figure.
+
+### 3. Oxygenarian
+This is a regular run where you cannot eat food or drink booze. It needs better spleen consumable support.
+
+### 2. Teetotaler
+This is just a regular run where you cannot drink booze.
+
+### 1. Boozetafarian
+This is just a regular run where you cannot eat food.
