@@ -29,7 +29,7 @@ it works. Requires you to eat manually. Fights as if you are a moxie build so if
 it is ok
 
 ### 36. Two Crazy Random Summer
-???
+The recommended class/sign combination for running autoscend in TCRS is Sauceror/Blender. Other signs should work okay too, but they won't have any special support (like automatic diet, or using certain nice cheap potions).
 
 ### 35. Dark Gyffte
 it is ok. with lots of perm points (from doing that path before) and IOTMs it is a breeze. But with no IOTMs and low perm points it will keep on dying so you should do the first few runs manually
@@ -63,7 +63,7 @@ it is ok
 it is ok
 
 ### 25. Community Service
-there is some really old and mostly outdated implementation. Not recommended if you own any IOTMs that let you do it more efficiently
+there is some really old and mostly outdated implementation. if you own any IOTMs that help make this path efficient then it is not recommended you run it on autoscend. Use sauceror class.
 
 ### 24. One Crazy Random Summer
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/321
@@ -71,6 +71,10 @@ https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/321
 
 ### 23. Actually Ed the Undying
 works well
+The recommended choices in Valhalla for Actually Ed the Undying are:
+* Astral Pilsners
+* Astral Ring if you have less than 20 skill points, Astral Belt otherwise
+* Opossum moon sign
 
 ### 22. Standard
 works well
