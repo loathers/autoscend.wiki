@@ -8,6 +8,7 @@ However many older paths still work and even receive the occasional update.
 mostly implemented. It will do the majority of the path. Then abort telling you to do a few zones that are not being automated yet.
 
 ### Path of the Plumber
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/325
 it works. Requires you to eat manually. Fights as if you are a moxie build so if you do the pie trick with the diabolic pizza oven then it will not be able to do scaling battles until you gain enough moxie.
 
 ### Kingdom of exploathing
@@ -26,7 +27,8 @@ can complete runs. It will die against every protest mask in the early run, requ
 Possible. Consumption currently needs to be handled manually as Mafia’s Item Manager (or maybe the consumption script) doesn’t recognise the G issue (tries to Summon Clip Art, for example).
 
 ### Pocket Familiars
-Previously extremely broken. Most of the time it fails to wear any equipment that it needs. Currently it gets confused with Non-Combats and loses combat occasionally, but with some coaxing a run is possible.
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/185
+Previously extremely broken. Most of the time it fails to wear any equipment that it needs. Currently it gets confused with Non-Combats and loses combat occasionally, but with some coaxing a run is possible. Just make sure to watch it carefully (preferably with tourguide open) to make sure you catch it trying to go somewhere without the correct outfit and thus preventing wasted adventures
 
 ### Live. Ascend. Repeat.
 ??
@@ -50,6 +52,7 @@ it is ok
 there is some really old and mostly outdated implementation. Not recommended if you own any IOTMs that let you do it more efficiently
 
 ### One Crazy Random Summer
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/321
 ??
 
 ### Actually Ed the Undying
@@ -59,6 +62,7 @@ works well
 ??
 
 ### Heavy Rains
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/198
 works well
 
 ### Slow and Steady
@@ -87,6 +91,7 @@ tested with pastamancer and no issues found
 zero implementation in autoscend... also needs better mafia support before we can even start on it.
 
 ### Bugbear invasion
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/90
 It will finish most of the run but won’t do path specific stuff. With lots of copiers it is still possible to do 2day run by first running autoscend and then manually using all your copiers to manually do path specific fights.
 
 ### Avatar of Boris:
@@ -109,3 +114,13 @@ it mostly works, with manual interventions. Acquiring Teachings of the Fist need
 ### Bees Hate You
 it works, can do a 4 day run with many skills and IOTMs.
 even received a big update recently, which might have cut down that day figure.
+
+### Hardcore
+works well.
+
+### Softcore
+works well. could use some pulls optimizations. often leaves unused pulls for you to manually pull with.
+
+### Casual
+https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
+Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
