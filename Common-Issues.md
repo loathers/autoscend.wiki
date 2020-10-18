@@ -31,6 +31,9 @@ Then send us `filtered.txt`
 ### We are in an A-Boo Peak cycle and can't find anything else to do. Aborting.
 This sometimes happens when a lot of free fights/crafts (anything that doesn’t advance the turn) are done in a row while A-Boo Peak is done and blocked by resistance. So it’s most common in challenge paths. Adventure somewhere and rerun.
 
+### Not using the Genie Bottle
+Autoscend assumes you don’t want to use wishes automatically. If you do want to use wishes automatically, use gCLI command `set auto_useWishes=true`
+
 ### Mafia aborts immediately saying it cannot find some files
 This sometimes happens when we move, rename, or add new files (which we have recently done).
 
