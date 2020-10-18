@@ -34,6 +34,10 @@ This sometimes happens when a lot of free fights/crafts (anything that doesn’t
 ### Not using the Genie Bottle
 Autoscend assumes you don’t want to use wishes automatically. If you do want to use wishes automatically, use gCLI command `set auto_useWishes=true`
 
+### Not using FantasyRealm/Boxing Daycare/Detective School/Another IOTM with daypass
+KoLmafia cannot distinguish between a daypass and permanent access. This causes issues with automatic tracking.
+As such you need to manually inform mafia which of those zones you have. You can do so in the mafia settings. look for `-IotM Tracking` and use the checkboxes there to inform mafia of which of those you already have
+
 ### Mafia aborts immediately saying it cannot find some files
 This sometimes happens when we move, rename, or add new files (which we have recently done).
 
