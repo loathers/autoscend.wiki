@@ -1,15 +1,9 @@
 # Path Support
-autoscend is focused on actively supporting standard, current challenge path, and Actually Ed the Undying.
+autoscend is focused on actively supporting Standard, the current Challenge path, and Actually Ed the Undying.
 However many older paths still work and even receive the occasional update.
 
 ## Path Details
 Note below that some path numbers are skipped. that is because those paths were never released
-
-### Hardcore
-works well.
-
-### Softcore
-works well. could use some pulls optimizations. often leaves unused pulls for you to manually pull with.
 
 ### Casual
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
@@ -19,14 +13,14 @@ Works. Has a problem where it will use all your crappy waiter disguises to acqui
 does not do anything. just lets you know how many days are left (you automatically finish it on day 3 regardless of what you do. can do a 0 adv run)
 
 ### 39. Low Key Summer
-Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team for making a path that is Standard + 253 adventures worth of delay.
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team for making a path that is a regular run + 253 adventures worth of delay.
 
 ### 38. Path of the Plumber
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/325
 it works. Requires you to eat manually. Fights as if you are a moxie build so if you do the pie trick with the diabolic pizza oven then it will not be able to do scaling battles until you gain enough moxie.
 
 ### 37. Kingdom of Exploathing
-it is ok
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
 
 ### 36. Two Crazy Random Summer
 As the path has been reseeded multiple times since this path was the current challenge path, it is unlikely that this is well supported any more (if at all). Also as the seeds will change regularly as more effects are added to KoL, it is also unlikely support will ever be improved.
@@ -70,10 +64,6 @@ https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/321
 ??
 
 ### 23. Actually Ed the Undying
-The recommended choices in Valhalla for Actually Ed the Undying are:
-* Astral Pilsners
-* Astral Ring if you have less than 20 skill points, Astral Belt otherwise
-* Opossum moon sign
 Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
 
 ### 21. Picky
@@ -97,13 +87,13 @@ with no IOTM seal clubber the run took 9 days which is way too long. Needs optim
 it does not know how to handle special drinking rules in KOHLS (very few drinks are allowed in that path. And you need to drink some items as soon as they drop). Which pretty much wastes most of your liver space. Also you will probably need to manually do the initial adventures in kohls and also upgrading yearbook camera manually (if you are going for that trophy). That said, you can let it run and handle the rest of the day. Works better in softcore where you can pull the right drinks to avoid completely wasting your liver space
 
 ### 14. BIG
-works well
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
 
 ### 12. Avatar of Jarlsberg
 unplayable. It does not know how to fight. eating support minimally tested
 
 ### 11. Class Act
-tested with pastamancer and no issues found
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
 
 ### 10. Zombie Slayer
 zero implementation in autoscend... also needs better mafia support before we can even start on it.
