@@ -18,10 +18,7 @@ You need to disable the kingdom of loathing (not mafia. Kingdom of loathing itse
 If this still happens after doing the above, report it as a bug
 
 ### The script says there’s nothing left to do but I definitely see stuff left to do
-#### Billiards room
-The script tries to avoid adventuring unless it has enough pool skill to guarantee success. Drink more (up to 10 inebriety), that helps. If you can’t get drunker, take a look at http://kol.coldfront.net/thekolwiki/index.php/Pool_Skill and figure out how to do it manually. In aftercore, considering doing the Billiards Room semirare adventure to increase your base pool skill - it’ll make future runs faster!
-#### Nope, it’s not the billiards room
-Weird. Check to see if any warnings are being logged, then if not, execute the following GCLI commands:
+Check to see if any warnings are being logged, then if not, execute the following GCLI commands:
 `debug ash on`
 `autoscend.ash`
 This will make a ~250MB .txt file with a name like `ASH_20200423`. Prune this down with the following command-line command (on MacOS or Linux, or the WSL, not Mafia)
