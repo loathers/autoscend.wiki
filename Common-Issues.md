@@ -4,7 +4,7 @@ Mafia tracks a lot of stuff for us (quest completion, which IOTMs are available,
 ### I’m in Dark Gyffte and it keeps removing all my skills! What the heck?
 Mafia uses an internal property to store how many permanent DG "skill points" you’ve obtained (20 permanent bonus HP per skill point).
 
-Skill points = (# of softcore DG runs) + 2*(# of hardcore DG runs) + pay to win points if you got any. Note that it caps at 23 and cannot go above it
+Skill points = (# of softcore DG runs) + 2*(# of hardcore DG runs) + [Bucket of ancient Vampyre blood](https://kol.coldfront.net/thekolwiki/index.php/Bucket_of_ancient_Vampyre_blood). Note that it caps at 23 skill points and cannot go above it
 
 Your recorded skill point value might be wrong. use gCLI command `get darkGyfftePoints` and compare it to how many Dark Gyffte runs you’ve completed. If it’s way lower, fix it with the gCLI command `set darkGyfftePoints=11`. replace 11 with the number of skillpoints you should have.
 
