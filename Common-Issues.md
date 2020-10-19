@@ -10,7 +10,7 @@ Your recorded skill point value might be wrong. use gCLI command `get darkGyffte
 
 ### The program aborts when I try to run it. Invalid syntax or something
 You might be running the wrong script. There are a bunch of files in `/autoascend/` folder that are path-specific and not real scripts. Those files contain functions that get imported into the real autoscend script, and as such are not designed to actually be ran directly.
-Files such as `auto_batpath.ash` and auto_sneakypete.ash`. You do not want to run these! You want to run autoscend.ash , no matter what challenge path you’re in. I promise. It’ll be fine.
+Files such as `auto_batpath.ash` and `auto_sneakypete.ash`. You do not want to run these! You want to run autoscend.ash , no matter what challenge path you’re in. I promise. It’ll be fine.
 
 ### Autoscend is getting stuck in an infinite loop
 You need to disable the kingdom of loathing (not mafia. Kingdom of loathing itself) setting for zone level warnings: In “options” check Disable "This area might be too tough for you" warnings
