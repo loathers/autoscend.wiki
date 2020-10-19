@@ -6,7 +6,7 @@ Mafia uses an internal property to store how many permanent DG "skill points" yo
 
 Skill points = (# of softcore DG runs) + 2*(# of hardcore DG runs) + [Bucket of ancient Vampyre blood](https://kol.coldfront.net/thekolwiki/index.php/Bucket_of_ancient_Vampyre_blood). Note that it caps at 23 skill points and cannot go above it
 
-Your recorded skill point value might be wrong. use gCLI command `get darkGyfftePoints` and compare it to how many Dark Gyffte runs you’ve completed. If it’s way lower, fix it with the gCLI command `set darkGyfftePoints=11`. replace 11 with the number of skillpoints you should have.
+Your recorded skill point value might be wrong. use gCLI command `get darkGyfftePoints` and compare it to how many Dark Gyffte runs you’ve completed. If it is lower fix it with the gCLI command `set darkGyfftePoints=11`. replace 11 with the number of skillpoints you should have. Do not forget the cap of 23
 
 ### The program aborts when I try to run it. Invalid syntax or something
 You might be running the wrong script. There are a bunch of files in `/autoascend/` folder that are path-specific and not real scripts. Those files contain functions that get imported into the real autoscend script, and as such are not designed to actually be ran directly.
