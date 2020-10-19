@@ -19,7 +19,7 @@ Works. Has a problem where it will use all your crappy waiter disguises to acqui
 does not do anything. just lets you know how many days are left (you automatically finish it on day 3 regardless of what you do. can do a 0 adv run)
 
 ### 39. Low Key Summer
-mostly implemented. It will do the majority of the path. Then abort telling you to do a few zones that are not being automated yet.
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team for making a path that is Standard + 253 adventures worth of delay.
 
 ### 38. Path of the Plumber
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/325
@@ -29,7 +29,7 @@ it works. Requires you to eat manually. Fights as if you are a moxie build so if
 it is ok
 
 ### 36. Two Crazy Random Summer
-The recommended class/sign combination for running autoscend in TCRS is Sauceror/Blender. Other signs should work okay too, but they won't have any special support (like automatic diet, or using certain nice cheap potions).
+As the path has been reseeded multiple times since this path was the current challenge path, it is unlikely that this is well supported any more (if at all). Also as the seeds will change regularly as more effects are added to KoL, it is also unlikely support will ever be improved.
 
 ### 35. Dark Gyffte
 it is ok. with lots of perm points (from doing that path before) and IOTMs it is a breeze. But with no IOTMs and low perm points it will keep on dying so you should do the first few runs manually
@@ -38,7 +38,7 @@ it is ok. with lots of perm points (from doing that path before) and IOTMs it is
 can complete runs. It will die against every protest mask in the early run, requiring manual intervention for killing ed and naughty sorceress. At gremlins it aborts and tells the user to do them manually then rerun autoscend.
 
 ### 33. G-Lover
-Possible. Consumption currently needs to be handled manually as Mafia’s Item Manager (or maybe the consumption script) doesn’t recognise the G issue (tries to Summon Clip Art, for example).
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team.
 
 ### 32. Pocket Familiars
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/185
@@ -57,7 +57,7 @@ it is ok
 ??
 
 ### 27. The Source
-it is ok
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
 
 ### 26. Avatar of West of Loathing
 it is ok
@@ -70,14 +70,11 @@ https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/321
 ??
 
 ### 23. Actually Ed the Undying
-works well
 The recommended choices in Valhalla for Actually Ed the Undying are:
 * Astral Pilsners
 * Astral Ring if you have less than 20 skill points, Astral Belt otherwise
 * Opossum moon sign
-
-### 22. Standard
-works well
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
 
 ### 21. Picky
 It is just like a partial standard run. should work fine.
@@ -133,14 +130,13 @@ works like a semi-unrestricted run. Can do a 2 day run
 it mostly works, with manual interventions. Acquiring Teachings of the Fist needs to be done manually, as does unlocking hidden city buildings (no machete), and adventuring on the zeppelin (no ticket possible), and it gets stuck when it doesn’t have enough meat to buy something.
 
 ### 4. Bees Hate You
-it works, can do a 4 day run with many skills and IOTMs.
-even received a big update recently, which might have cut down that day figure.
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues). Note: We know it is slow, that's on the KoL dev team.
 
 ### 3. Oxygenarian
-This is a regular run where you cannot eat food or drink booze. It needs better spleen consumable support.
+This is a regular run where you cannot eat food or drink booze. Should run without interruption however we don't support using spleen to generate adventures so you will have to manually fill it (and it may end up used by more recent IotMs if you have them e.g. Eight Days a Week Pill Keeper, Space Jellyfish jellies etc.).
 
 ### 2. Teetotaler
-This is just a regular run where you cannot drink booze.
+This is just a regular run where you cannot drink booze. Should run without interruption.
 
 ### 1. Boozetafarian
-This is just a regular run where you cannot eat food.
+This is just a regular run where you cannot eat food. Should run without interruption.
