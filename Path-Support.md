@@ -84,7 +84,7 @@ tested with pastamancer and no issues found.
 with no IOTM seal clubber the run took 9 days which is way too long. Needs optimization
 
 ### 15. KOLHS
-it does not know how to handle special drinking rules in KOHLS (very few drinks are allowed in that path. And you need to drink some items as soon as they drop). Which pretty much wastes most of your liver space. Also you will probably need to manually do the initial adventures in kohls and also upgrading yearbook camera manually (if you are going for that trophy). That said, you can let it run and handle the rest of the day. Works better in softcore where you can pull the right drinks to avoid completely wasting your liver space
+autoscend can fully automate a kolhs run. It will also get the 1 permanent yearbook upgrade per ascension. It only drinks until 10 drunkness + drinks the steel margarita. You will need to manually drink the rest. It currently does not make use of saved by the bell buffs nor crafting.
 
 ### 14. BIG
 Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
