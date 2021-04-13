@@ -103,15 +103,12 @@ https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/90
 It will finish most of the run but won’t do path specific stuff. With lots of copiers it is still possible to do 2day run by first running autoscend and then manually using all your copiers to manually do path specific fights.
 
 ### 8. Avatar of Boris:
-as of 2020-05-17:
--boris is poorly implemented on autoscend right now. if you insist on playing it:
---it does not know how to use laugh it off to heal (it can only use it to burn excess MP regen which is a very small amount per adv), nontrivial to fix so it will be a while before fixed.
---manually do clancy quests, you will need the regen. mafia tracking is broken on this which causes inevitable infinite loop
---whenever it dies it is suggested you spend some ~50 turns in haunted bedroom farming meat, mox, and mus so you can overpower your enemies without dying.
---use all your clovers on moxie (haunted ballroom) every day
---you might want to manually rush steel lasagna.
---you definitely want to manually rush unlocking spookyraven 2nd floor for access to haunted bedroom
---if you die to a ghost somewhere, manually eat until at your stomach fullness is at least 5 so that it can deal damage to it via heroic belch. (it does not use that skill unless at least at 5 stomach because that skill deals scaling damage based on stomach fullness)
+as of 2021-04-12:
+-boris is currently playable on autoscend. It might struggle in accounts with no iotms and low boris skill perms.
+--it will only heal HP with laugh it off. fixing it to be able to use HP restoring items is nontrivial.
+--if you are low on perms and low on iotms then manually do clancy quests, you will need the regen. mafia tracking is broken on this so we can't do the quest for you.
+--on no IOTM account with low boris skill perms you might need to occasionally spend some turns in haunted bedroom farming meat, mox, and mus. and using your clovers on moxie (haunted ballroom).
+--if you die to a ghost somewhere, manually eat until at your stomach fullness is at least 5 so that it can deal damage to it via heroic belch. (it does not use that skill unless at least at 5 stomach because that skill deals scaling damage based on stomach fullness. and it does not automatically eat for the purpose of belching at ghosts)
 
 ### 7. Trendy
 works like a semi-unrestricted run. Can do a 2 day run
