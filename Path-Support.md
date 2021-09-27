@@ -9,6 +9,18 @@ Note below that some path numbers are skipped. that is because those paths were 
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
 Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
 
+
+### 43. Wildfire
+
+For Softcore, it is recommended to have 19,700 Carat Gold in your storage. We'll pull it and autosell to easily pay for needed watering upgrades.
+For Hardcore, we do not recommend running autoscend on this path if you have a new account. IOTM's will help survive until 5k meat is reached to grease the pump.
+
+### 42. Quantum Terrarium
+Runs path mostly without interruption. Does not use Q.F.I.D.M.A.
+
+### 41. You, Robot
+Not supported
+
 ### 40. Grey Goo
 does not do anything. just lets you know how many days are left (you automatically finish it on day 3 regardless of what you do. can do a 0 adv run)
 
