@@ -13,6 +13,7 @@ Works. Has a problem where it will use all your crappy waiter disguises to acqui
 ### 43. Wildfire
 
 For Softcore, it is recommended to have 19,700 Carat Gold in your storage. We'll pull it and autosell to easily pay for needed watering upgrades.
+
 For Hardcore, we do not recommend running autoscend on this path if you have a new account. IOTM's will help survive until 5k meat is reached to grease the pump.
 
 ### 42. Quantum Terrarium
