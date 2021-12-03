@@ -117,11 +117,11 @@ It will finish most of the run but won’t do path specific stuff. With lots of 
 
 ### 8. Avatar of Boris:
 as of 2021-04-12:
--boris is currently playable on autoscend. It might struggle in accounts with no iotms and low boris skill perms.
---it will only heal HP with laugh it off. fixing it to be able to use HP restoring items is nontrivial.
---if you are low on perms and low on iotms then manually do clancy quests, you will need the regen. mafia tracking is broken on this so we can't do the quest for you.
---on no IOTM account with low boris skill perms you might need to occasionally spend some turns in haunted bedroom farming meat, mox, and mus. and using your clovers on moxie (haunted ballroom).
---if you die to a ghost somewhere, manually eat until at your stomach fullness is at least 5 so that it can deal damage to it via heroic belch. (it does not use that skill unless at least at 5 stomach because that skill deals scaling damage based on stomach fullness. and it does not automatically eat for the purpose of belching at ghosts)
+boris is currently playable on autoscend. It might struggle in accounts with no iotms and low boris skill perms.
+* it will only heal HP with laugh it off. fixing it to be able to use HP restoring items is nontrivial.
+* if you are low on perms and low on iotms then manually do clancy quests, you will need the regen. mafia tracking is broken on this so we can't do the quest for you.
+* on no IOTM account with low boris skill perms you might need to occasionally spend some turns in haunted bedroom farming meat, mox, and mus. and using your clovers on moxie (haunted ballroom).
+* if you die to a ghost somewhere, manually eat until at your stomach fullness is at least 5 so that it can deal damage to it via heroic belch. (it does not use that skill unless at least at 5 stomach because that skill deals scaling damage based on stomach fullness. and it does not automatically eat for the purpose of belching at ghosts)
 
 ### 7. Trendy
 works like a semi-unrestricted run. Can do a 2 day run
