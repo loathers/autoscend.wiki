@@ -9,6 +9,17 @@ Note below that some path numbers are skipped. that is because those paths were 
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
 Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
 
+### 46. Fall of the Dinosaurs
+
+Should run with limited issues with combat support for path specific peculiarities.
+
+### 45. Journeyman
+
+Should run with limited issues. May need to manually adventure in some off-path locations to get certain skills that really help Autoscend. See [Journeyman Skill Sheet](https://docs.google.com/spreadsheets/d/1NNDAN4FAuzXLyJpa16uEKO3IxkyiBVF1XAfYuE_RLuQ/edit#gid=0) for where you may want to manually adventure.
+
+### 44. Grey You
+
+No support. Use one of the dedicated Grey You scripts, such as loop-gyou
 
 ### 43. Wildfire
 
