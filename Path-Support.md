@@ -9,6 +9,10 @@ Note below that some path numbers are skipped. that is because those paths were 
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
 Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
 
+### 47. Avatar of Shadows Over Loathing
+
+Will purchase skills and use them appropriately in and out of combat. Can uncurse cursed items if the user chooses to via preference. If not relatively high shiny, this path will be difficult regarding MP regen.
+
 ### 46. Fall of the Dinosaurs
 
 Should run with limited issues with combat support for path specific peculiarities.
