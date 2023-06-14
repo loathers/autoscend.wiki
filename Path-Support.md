@@ -9,6 +9,9 @@ Note below that some path numbers are skipped. that is because those paths were 
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
 Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
 
+### 48. Legacy of Loathing
+Basic support is complete. Will pick IOTM as you unlock them. More work to do to fully support these older IOTM. Suggest picking Sauceror as they have excellent MP regen with Curse of Weaksauce
+
 ### 47. Avatar of Shadows Over Loathing
 
 Will purchase skills and use them appropriately in and out of combat. Can uncurse cursed items if the user chooses to via preference. If not relatively high shiny, this path will be difficult regarding MP regen.
@@ -35,7 +38,7 @@ For Hardcore, we do not recommend running autoscend on this path if you have a n
 Runs path mostly without interruption. Does not use Q.F.I.D.M.A.
 
 ### 41. You, Robot
-Not supported
+Supported
 
 ### 40. Grey Goo
 does not do anything. just lets you know how many days are left (you automatically finish it on day 3 regardless of what you do. can do a 0 adv run)
