@@ -11,3 +11,4 @@ autoscend is a script that will play through an entire ascension for you in the 
 * [[Common Issues]]
 * [[Path Support]]
 * [[IOTM Support]]
+* [[Extra Items Used in Normal (Softcore) Runs]]
