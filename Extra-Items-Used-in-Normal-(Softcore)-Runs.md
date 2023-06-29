@@ -1,0 +1,1 @@
+This page contains information about items which will be utilized by autoscend, but the script will not pull them for you.
