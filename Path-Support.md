@@ -105,7 +105,7 @@ https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/198
 works well
 
 ### 18. Slow and Steady
-works like a slow unrestricted run. If you manually pull 20 cornucopias on day3 to skip war you can do a 4 day run with autoscend.
+works like a slow unrestricted run.
 
 ### 17. Avatar of Sneaky pete
 it is ok. Room for improvement
