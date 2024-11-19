@@ -6,7 +6,7 @@ However many older paths still work and even receive the occasional update.
 Note below that some path numbers are skipped. that is because those paths were never released
 
 ### Casual
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
+https://github.com/loathers/autoscend/issues/218
 Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
 
 ### 52. Avant Guard
@@ -56,14 +56,14 @@ Supported
 does not do anything. just lets you know how many days are left (you automatically finish it on day 3 regardless of what you do. can do a 0 adv run)
 
 ### 39. Low Key Summer
-Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team for making a path that is a regular run + 253 adventures worth of delay.
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team for making a path that is a regular run + 253 adventures worth of delay.
 
 ### 38. Path of the Plumber
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/325
+https://github.com/loathers/autoscend/issues/325
 it works. Requires you to eat manually. Fights as if you are a moxie build so if you do the pie trick with the diabolic pizza oven then it will not be able to do scaling battles until you gain enough moxie.
 
 ### 37. Kingdom of Exploathing
-Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues).
 
 ### 36. Two Crazy Random Summer
 As the path has been reseeded multiple times since this path was the current challenge path, it is unlikely that this is well supported any more (if at all). Also as the seeds will change regularly as more effects are added to KoL, it is also unlikely support will ever be improved.
@@ -75,10 +75,10 @@ it is ok. with lots of perm points (from doing that path before) and IOTMs it is
 can complete runs. It will die against every protest mask in the early run, requiring manual intervention for killing ed and naughty sorceress. At gremlins it aborts and tells the user to do them manually then rerun autoscend.
 
 ### 33. G-Lover
-Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team.
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team.
 
 ### 32. Pocket Familiars
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/185
+https://github.com/loathersy/autoscend/issues/185
 Previously extremely broken. Most of the time it fails to wear any equipment that it needs. Currently it gets confused with Non-Combats and loses combat occasionally, but with some coaxing a run is possible. Just make sure to watch it carefully (preferably with tourguide open) to make sure you catch it trying to go somewhere without the correct outfit and thus preventing wasted adventures
 
 ### 31. Live. Ascend. Repeat.
@@ -94,26 +94,26 @@ it is ok
 ??
 
 ### 27. The Source
-Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues).
 
 ### 26. Avatar of West of Loathing
 it is ok
 
 ### 25. Community Service
-there is some really old and mostly outdated implementation. if you own any IOTMs that help make this path efficient then it is not recommended you run it on autoscend. Use sauceror class.
+Use one of the dedicated Community Service scripts.
 
 ### 24. One Crazy Random Summer
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/321
+https://github.com/loathers/autoscend/issues/321
 ??
 
 ### 23. Actually Ed the Undying
-Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues).
 
 ### 21. Picky
 It is just like a partial standard run. should work fine.
 
 ### 19. Heavy Rains
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/198
+https://github.com/loathers/autoscend/issues/198
 works well
 
 ### 18. Slow and Steady
@@ -130,19 +130,19 @@ with no IOTM seal clubber the run took 9 days which is way too long. Needs optim
 autoscend can fully automate a kolhs run. It will also get the 1 permanent yearbook upgrade per ascension. It only drinks until 10 drunkness + drinks the steel margarita. You will need to manually drink the rest. It currently does not make use of saved by the bell buffs nor crafting. many IOTM and all skills permed account does 3 day HC and SC. 0 IOTM and low skill permed account does 5 day SC
 
 ### 14. BIG
-Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues).
 
 ### 12. Avatar of Jarlsberg
 unplayable. It does not know how to fight. eating support minimally tested
 
 ### 11. Class Act
-Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues).
+Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues).
 
 ### 10. Zombie Slayer
 zero implementation in autoscend... also needs better mafia support before we can even start on it.
 
 ### 9. Bugbear invasion
-https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/90
+https://github.com/loathers/autoscend/issues/90
 It will finish most of the run but won’t do path specific stuff. With lots of copiers it is still possible to do 2day run by first running autoscend and then manually using all your copiers to manually do path specific fights.
 
 ### 8. Avatar of Boris:
