@@ -9,6 +9,18 @@ Note below that some path numbers are skipped. that is because those paths were 
 https://github.com/Loathing-Associates-Scripting-Society/autoscend/issues/218
 Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
 
+### 52. Avant Guard
+Should run without interruption.
+
+### 51. 11 Things I Hate About U
+Should run without interruption.
+
+### 50. WereProfessor
+Should run without interruption. Buys all skills. Will utilize professor equipment and werewolf skills. You may run into healing issues with low progression and/or as werewolf. Setting auto_IgnoreRestoreFailure to true is highly recommended.
+
+### 49. A Shrunken Adventure Am I
+Should run without interruption.
+
 ### 48. Legacy of Loathing
 Basic support is complete. Will pick IOTM as you unlock them. More work to do to fully support these older IOTM. Suggest picking Sauceror as they have excellent MP regen with Curse of Weaksauce
 
