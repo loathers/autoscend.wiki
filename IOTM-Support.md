@@ -11,7 +11,7 @@
 # 2024
 
 ## Takerspace
-* WIP, see PR #1532
+* Partial support: gets dinghy, anchor bomb and consumables, but doesn't support any of the equipment.
 
 ## Peace Turkey
 * Used for drops (low priority, after enough mini kiwis)
