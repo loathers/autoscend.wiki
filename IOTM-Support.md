@@ -61,15 +61,77 @@
 ## Chest Mimic
 * Not yet supported.
 
+# 2023
+
+## Hobo in Sheep's Clothing
+* Low priority fairy, low priority volley.
+
+## Rock Garden
+* Harvested daily, all items used.
+
+## SIT Course Voucher
+* Cryptobotanist at low levels.
+* Insectologist at high levels.
+
+## Closed Circuit Phone
+* Kills shadows, farms as many shadow bricks as possible using various methods (pickpockets, autumnaton etc).
+* Quest completed using artifact, buff taken is Shadow Waters used for item/meat drops.
+
+## Cursed Monkey Glove
+* Primarily used for [[wishes]].
+* Monkey slap, monkey point theoretically used when possible, may be bugged.
+
+## Cincho de Mayo
+* Primary used for [[NC forces]].
+* Remaining points may be used for Confetti Extravaganza stats.
+
+## 2002 Mr Store Catalog
+* Gets Secret Doors if not permed.
+  * Uses/autosells stat items depending on stats/meat.
+  * Uses invulnerability scrolls in various places.
+* Gets meat butler d1.
+* Monolith stats used in certain paths.
+* Pro skateboard for drop doubling (used on tomb rat king).
+* FLUDA for item drops.
+  * Douse support WIP.
+* Loathing legion microphone for various buffs, mostly item.
+
+## Patriotic Eagle
+* WIP, see PR #1403
+
+## August Scepter
+* Baywatch
+* Waffles used for replaces in various places.
+* Lost stomach for turngen.
+* May summon tiny gold medal depending on other options.
+* Lucky source.
+* Incredibly well-lit for item/meat drop bonuses.
+
+## Book of Facts
+* [[Wishes]]
+* Habitats used for several quest monsters (lobsterfrogman, dirty old lich) and often free fights (eldritch tentacle).
+* Circadian rhythms used in Shadow Realm if possible, war battlefield if not.
+
+## Jill-of-All-Trades
+* Primary fairy/volley due to high LED candle bonuses.
+  * Should also be primary leprechaun, sometimes displaced by hobo monkey, needs checking.
+* High priority drop familiar until map dropped.
+  * Map not used yet.
+
+## Burning Leaves
+* Forest Canopy Bed used for bonus rests.
+* Resin used to boost leaf drops.
+* Leaflet fights not yet supported.
+
+## Candy Cane Sword
+* Non-coms fully used.
+* Combat skills used at early opportunities.
+  * Use of sweet slash for tactical high HP kills (Wall of Bones) work in progress.
+
 # Older
 
 ### Genie Bottle
-As of April 2019, it currently uses wishes for
-* (1) Baa'baa'buran
-* (2) +sleaze dmg for zeppelin
-* (1) Frosty for +200% meat for nuns
-* (0-1) The elemental tower test, if necessary
-* Mountain Man, if you also have a Kitten Burglar
+* See [[wishes]].
 
 ### PirateRealm
 There’s no support for PirateRealm yet, Jeparo is waiting on Ezandora to write a high-quality script to depend on, because she’s a better scripter than he is. Also that zone is not really ascension relevant
