@@ -2,7 +2,7 @@
 
 ## Mt McHugeLarge Duffel
 * Regular use and level 08 quest supported.
-* Avalanche NC forces supported.
+* Avalanche [[NC forces|Forced Non‐combats]] supported.
 * Slash sniffs have code, may not work.
 
 ## Cyberrealm
@@ -82,7 +82,7 @@
 * Monkey slap, monkey point theoretically used when possible, may be bugged.
 
 ## Cincho de Mayo
-* Primary used for [[NC forces]].
+* Primary used for [[NC forces|Forced Non‐combats]].
 * Remaining points may be used for Confetti Extravaganza stats.
 
 ## 2002 Mr Store Catalog
