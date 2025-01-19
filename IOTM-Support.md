@@ -21,7 +21,9 @@
 * Batpockets used in shadow realm.
 
 ## Clan photo booth
-* Not yet supported.
+* Grabs myst effect only at day start, all 150 turns.
+* Grabs Fake arrow-through-the-head, two other items (currently astronaut helmet, monocle on a stick, may change)
+* Uses BAFH for all unlockable items, get whitelisted to use these (In the in-game chat window, type "/w bafhbot whitelist bafh")
 
 ## Sept-Ember Censer
 * Used for bridge parts, mouthwash levelling (with bembershoot).
