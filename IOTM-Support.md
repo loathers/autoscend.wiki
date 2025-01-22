@@ -99,7 +99,7 @@
 * Loathing legion microphone for various buffs, mostly item.
 
 ## Patriotic Eagle
-* WIP, see PR #1403
+* WIP, see PR #1403, PR #1560, PR #1561, PR #1562
 
 ## August Scepter
 * Baywatch
@@ -108,6 +108,8 @@
 * May summon tiny gold medal depending on other options.
 * Lucky source.
 * Incredibly well-lit for item/meat drop bonuses.
+* End of day may get mainstat if haven't already used/below level 13
+* End of day Left/Off-Hander's Day if Off-hand has rollover adventures
 
 ## Book of Facts
 * [[Wishes]]
@@ -127,6 +129,7 @@
 
 ## Candy Cane Sword
 * Non-coms fully used.
+* Will use in place off eleven-foot pole
 * Combat skills used at early opportunities.
   * Use of sweet slash for tactical high HP kills (Wall of Bones) work in progress.
 
