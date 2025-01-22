@@ -1,9 +1,9 @@
 # 2025
 
 ## Mt McHugeLarge Duffel
-* Regular use and level 08 quest supported.
+* Regular use and level 08 quest supported (with or without NC forces).
 * Avalanche [[NC forces|Forced Non‐combats]] supported.
-* Slash sniffs have code, may not work.
+* Slash sniffs supported.
 
 ## Cyberrealm
 * Not yet supported.
