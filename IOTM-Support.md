@@ -99,7 +99,8 @@
 * Loathing legion microphone for various buffs, mostly item.
 
 ## Patriotic Eagle
-* WIP, see PR #1403, PR #1560, PR #1561, PR #1562
+* WIP, see PR #1403, PR #1561, PR #1562
+* Will screech away phylums and delay going to zones if a needed phylum is banished
 
 ## August Scepter
 * Baywatch
