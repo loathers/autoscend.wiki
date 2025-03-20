@@ -9,6 +9,14 @@ Note below that some path numbers are skipped. that is because those paths were 
 https://github.com/loathers/autoscend/issues/218
 Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
 
+### 53. Z for Zootomist.
+Should run without interruption.
+Before starting, please make sure you have a barrrnacle, a killer bee, a stab bat, a ragamuffin imp and preferably an exotic parrot. Scary death orb may also help.
+Powerful recommended familiars are:
+* One of Quantum Entangler, Foul Ball, Defective Stapler
+* One of Dire Cassava, Phantom Limb. If too expensive, try a MagiMechTech MicroMechaMech instead.
+* Mechanical Songbird.
+
 ### 52. Avant Guard
 Should run without interruption.
 
