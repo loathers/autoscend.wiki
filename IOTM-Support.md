@@ -1,12 +1,17 @@
 # 2025
 
+## Toy Cupid Bow
+* Used for familiar experience in Zootomist.
+* Used when looking for item drops (although will be overruled by LED Candle on Jill).
+
 ## Mt McHugeLarge Duffel
 * Regular use and level 08 quest supported (with or without NC forces).
 * Avalanche [[NC forces|Forced Non‐combats]] supported.
 * Slash sniffs supported.
 
 ## Cyberrealm
-* Not yet supported.
+* Can use Synapse Blaster as a resistance source of last resort.
+* Does not use free fights.
 
 # 2024
 
