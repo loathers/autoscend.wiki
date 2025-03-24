@@ -11,9 +11,17 @@ Works. Has a problem where it will use all your crappy waiter disguises to acqui
 
 ### 53. Z for Zootomist.
 Should run without interruption.
-Before starting, please make sure you have a barrrnacle, a killer bee, a stab bat, a ragamuffin imp and preferably an exotic parrot. Scary death orb may also help.
+Before starting, please make sure you have:
+* A Barrrnacle.
+* A Killer Bee.
+* A Stab Bat.
+* A Ghoul Whelp.
+* A Ragamuffin Imp.
+* Preferably an exotic parrot.
+* Scary Death Orb may also help.
+
 Powerful recommended familiars are:
-* One of Quantum Entangler, Foul Ball, Defective Stapler
+* One of Quantum Entangler, Foul Ball, Defective Stapler.
 * One of Dire Cassava, Phantom Limb. If too expensive, try a MagiMechTech MicroMechaMech instead.
 * Mechanical Songbird.
 
