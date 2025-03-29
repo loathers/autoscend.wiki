@@ -94,7 +94,7 @@ can complete runs. It will die against every protest mask in the early run, requ
 Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues). Note: We know it is slow (e.g. 4 day Normal without IotMs), that's on the KoL dev team.
 
 ### 32. Pocket Familiars
-https://github.com/loathersy/autoscend/issues/185
+https://github.com/loathers/autoscend/issues/185
 Previously extremely broken. Most of the time it fails to wear any equipment that it needs. Currently it gets confused with Non-Combats and loses combat occasionally, but with some coaxing a run is possible. Just make sure to watch it carefully (preferably with tourguide open) to make sure you catch it trying to go somewhere without the correct outfit and thus preventing wasted adventures
 
 ### 31. Live. Ascend. Repeat.
