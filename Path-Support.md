@@ -6,8 +6,7 @@ However many older paths still work and even receive the occasional update.
 Note below that some path numbers are skipped. that is because those paths were never released
 
 ### Casual
-https://github.com/loathers/autoscend/issues/218
-Works. Has a problem where it will use all your crappy waiter disguises to acquire unnamed cocktails in copperhead club so you should manually closet those at the start of the run.
+Unsupported. Use at your own risk. Do NOT report issues with Casual. They will be summarily closed. This is not a Casual script.
 
 ### 53. Z for Zootomist.
 Should run without interruption.
