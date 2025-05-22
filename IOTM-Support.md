@@ -1,5 +1,13 @@
 # 2025
 
+## Peridot of Peril
+* Will equip the Peridot of Peril if zone has a monster to target
+* Will select the monster based on a priority list of what is available (YR, Copy, Sniff)
+
+## Leprecondo
+* Set up condo based on priority list
+* Will use items when retrieved
+
 ## Toy Cupid Bow
 * Used for familiar experience in Zootomist.
 * Used when looking for item drops (although will be overruled by LED Candle on Jill).
