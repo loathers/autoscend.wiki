@@ -142,7 +142,9 @@ tested with pastamancer and no issues found.
 with no IOTM seal clubber the run took 9 days which is way too long. Needs optimization
 
 ### 15. KOLHS
-autoscend can fully automate a kolhs run. It will also get the 1 permanent yearbook upgrade per ascension. It only drinks until 10 drunkness + drinks the steel margarita. You will need to manually drink the rest. It currently does not make use of saved by the bell buffs nor crafting. many IOTM and all skills permed account does 3 day HC and SC. 0 IOTM and low skill permed account does 5 day SC
+you need to complete the 40 turns in school manually, autoscend may break and loop. cleaver / kramco / thumb ring recommended.
+
+autoscend can fully automate a kolhs run otherwise. It will also get the 1 permanent yearbook upgrade per ascension assuming it naturally adventures in the right place. It only drinks until 10 drunkness + drinks the steel margarita. You will need to manually drink the rest. It currently does not make use of saved by the bell buffs nor crafting. many IOTM and all skills permed account does 3 day HC and SC. 0 IOTM and low skill permed account does 5 day SC
 
 ### 14. BIG
 Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues).
