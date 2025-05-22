@@ -151,7 +151,7 @@ autoscend can fully automate a kolhs run otherwise. It will also get the 1 perma
 Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues).
 
 ### 12. Avatar of Jarlsberg
-unplayable. It does not know how to fight. eating support minimally tested
+Should run without interruption.
 
 ### 11. Class Act
 Should run without interruption. Please report any issues (potentially with old IotMs) on the [issue tracker](https://github.com/loathers/autoscend/issues).
