@@ -23,6 +23,7 @@ Powerful recommended familiars are:
 * One of Quantum Entangler, Foul Ball, Defective Stapler.
 * One of Dire Cassava, Phantom Limb. If too expensive, try a MagiMechTech MicroMechaMech instead.
 * Mechanical Songbird.
+* Teddy Borg
 
 ### 52. Avant Guard
 Should run without interruption.
