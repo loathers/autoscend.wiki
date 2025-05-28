@@ -8,6 +8,9 @@ Note below that some path numbers are skipped. that is because those paths were 
 ### Casual
 Unsupported. Use at your own risk. Do NOT report issues with Casual. They will be summarily closed. This is not a Casual script.
 
+### 54. Hat Trick
+Will run without interruption. Will choose and equip hats that aren't "dangerous" at certain points in run (thorns, +/- combat, smart +/- ML)
+
 ### 53. Z for Zootomist.
 Should run without interruption.
 Before starting, please make sure you have:
