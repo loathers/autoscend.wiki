@@ -1,8 +1,20 @@
 # 2025
 
+## Cooler Yeti
+* Will double booze adventure output if no longer need cold res for Mmm-Brr! Mouthwash levelling
+* Will use when cold res is needed
+
+## Prismatic Beret
+* Will busk when requested
+
 ## Peridot of Peril
 * Will equip the Peridot of Peril if zone has a monster to target
 * Will select the monster based on a priority list of what is available (YR, Copy, Sniff)
+
+## April Shower Thoughts Shield
+* Will equip/unequip to get buffs as needed
+* Will use Spit Balls
+* Will get the Northern Explosion Free YR
 
 ## Leprecondo
 * Set up condo based on priority list
@@ -74,7 +86,7 @@
   * High value fruits autosold.
 
 ## Chest Mimic
-* Not yet supported.
+* Will use as a Fairychaun. Does not summon eggs yet
 
 # 2023
 
