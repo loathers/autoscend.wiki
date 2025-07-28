@@ -119,7 +119,7 @@ Should run without interruption. Please report any issues (potentially with old 
 it is ok
 
 ### 25. Community Service
-Use one of the dedicated Community Service scripts.
+Use one of the dedicated Community Service scripts, such as [InstantSCCS](https://github.com/Pantocyclus/InstantSCCS).
 
 ### 24. One Crazy Random Summer
 https://github.com/loathers/autoscend/issues/321
