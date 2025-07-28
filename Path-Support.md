@@ -57,7 +57,7 @@ Should run with limited issues. May need to manually adventure in some off-path 
 
 ### 44. Grey You
 
-No support. Use one of the dedicated Grey You scripts, such as loop-gyou
+No support. Use one of the dedicated Grey You scripts, such as [loopstar] (https://github.com/Kasekopf/loopstar)
 
 ### 43. Wildfire
 
