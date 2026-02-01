@@ -1,3 +1,15 @@
+# 2026
+
+## Legendary Seal Clubbing Club
+
+* Uses the free kills (Club 'Em Back in Time)
+* Not current the other skills.
+
+## The Eternity Codpiece
+* Does not manually fit/change gems.
+* Just load it up with `massive gemstone` and you'll get a +50% item accessory that the maximizer will use.
+* Or whatever else you feel like loading it up with. But really, do massive gemstones.
+
 # 2025
 
 ## Cooler Yeti
