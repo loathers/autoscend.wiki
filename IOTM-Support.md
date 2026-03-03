@@ -1,5 +1,11 @@
 # 2026
 
+## Heartstone
+
+* Uses LUCK.
+* Uses BUFF for stat boosts when requested (eg tower)
+* Uses PALS for fam exp and cold res.
+
 ## Legendary Seal Clubbing Club
 
 * Uses the free kills (Club 'Em Back in Time)
@@ -8,7 +14,7 @@
 ## The Eternity Codpiece
 * Does not manually fit/change gems.
 * Just load it up with `massive gemstone` and you'll get a +50% item accessory that the maximizer will use.
-* Or whatever else you feel like loading it up with. But really, do massive gemstones.
+* Or whatever else you feel like loading it up with. But really, do massive gemstones (and OK maybe the Heartstone).
 
 # 2025
 
