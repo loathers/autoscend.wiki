@@ -8,6 +8,11 @@ Note below that some path numbers are skipped. that is because those paths were 
 ### Casual
 Unsupported. Use at your own risk. Do NOT report issues with Casual. They will be summarily closed. This is not a Casual script.
 
+### 56. Adventurer Meats World
+PR up at https://github.com/loathers/autoscend/pull/1719
+
+Getting a Stock Certificate and spending 500 turns ahead of time strongly recommended.
+
 ### 55. Under the Sea
 Not supported, probably won't be.
 
