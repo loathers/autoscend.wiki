@@ -9,8 +9,6 @@ Note below that some path numbers are skipped. that is because those paths were 
 Unsupported. Use at your own risk. Do NOT report issues with Casual. They will be summarily closed. This is not a Casual script.
 
 ### 56. Adventurer Meats World
-PR up at https://github.com/loathers/autoscend/pull/1719
-
 Requires a high level of shininess, especially Mobius ring.
 
 Getting a Stock Certificate and spending 500 turns ahead of time strongly recommended.
