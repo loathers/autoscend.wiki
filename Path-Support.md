@@ -11,6 +11,8 @@ Unsupported. Use at your own risk. Do NOT report issues with Casual. They will b
 ### 56. Adventurer Meats World
 PR up at https://github.com/loathers/autoscend/pull/1719
 
+Requires a high level of shininess, especially Mobius ring.
+
 Getting a Stock Certificate and spending 500 turns ahead of time strongly recommended.
 
 ### 55. Under the Sea
