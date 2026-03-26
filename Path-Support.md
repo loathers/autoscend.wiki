@@ -14,7 +14,7 @@ Requires a high level of shininess, especially Mobius ring.
 Getting a Stock Certificate and spending 500 turns ahead of time strongly recommended.
 
 ### 55. Under the Sea
-Not supported, probably won't be.
+Not supported, probably won't be. Consider https://github.com/Kasekopf/loopstar/tree/sea
 
 ### 54. Hat Trick
 Will run without interruption. Will choose and equip hats that aren't "dangerous" at certain points in run (thorns, +/- combat, smart +/- ML)
