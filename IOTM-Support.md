@@ -1,5 +1,13 @@
 # 2026
 
+## Baseball Diamond
+
+* Nope
+
+## Archaeologist's Spade
+
+* Nope
+
 ## Heartstone
 
 * Uses LUCK.
@@ -17,6 +25,24 @@
 * Or whatever else you feel like loading it up with. But really, do massive gemstones (and OK maybe the Heartstone).
 
 # 2025
+
+## Skeleton of Crimbo Past
+* Will treat as item drop familiar, get knucklebones, and spend them if the food / booze / spleen buff is good.
+
+## Shrunken Head
+* Will try to get a meat / item buff
+
+## Blood Cubic Zirconia
+* Not yet, PR being worked on
+
+## Monodent
+* Will use the banish
+* Will Summon a Wave for the Nuns
+* Will convert to Some Fish sometimes (when we want don't want drops from the current monster) 
+
+## Mobius Ring
+* Will equip to get noncombats
+* Will equip to get time cops as a last resort
 
 ## Cooler Yeti
 * Will double booze adventure output if no longer need cold res for Mmm-Brr! Mouthwash levelling
